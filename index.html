@@ -8,6 +8,7 @@
 
     <title>TechWave</title>
     <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
 </head>
 
 <body>
@@ -21,27 +22,24 @@
                     <li><a href="">Host</a></li>
                 </ul>
                 <button
-                    class="bg-linear-to-tr from-yellow-400 via-pink-600 to-purple-600 text-white px-4 py-2 rounded-4xl">Subscribe</button>
+                    class="bg-linear-to-tr from-yellow-400 via-pink-600 to-purple-600 text-white px-4 py-2 rounded-4xl cursor-pointer">Subscribe</button>
             </nav>
         </div>
     </header>
-    <section id="background">
-
-        <div class="mic-container">
-
-            <div class="circle-hero"><img class="w-[300px]" src="assets/hero-circle.png" alt=""></div>
-            <div class="mic-hero"><img src="assets/microphone.png" alt=""></div>
-            <div>
-                <h3 class="text-white text-4xl">TechWave</h3>
+    <section class="bg-[url(assets/hero-bg.png)] h-[900px] bg-no-repeat bg-cover relative">
+            <img class="w-[415px] top-[130px] right-[745px] absolute" src="assets/hero-circle.png" alt="">
+            <button class="cursor-pointer"><img class="w-[170px] top-[195px] left-[870px] hover:animate-spin absolute" src="assets/microphone.png" alt=""></button>
+            <h1 class="text-white text-7xl font-bold absolute top-[600px] left-[790px]">TechWave</h1>
+            <div class="absolute top-[720px] left-[650px] text-white text-xl  font-light">
                 <p>Your daily dose of tech insights, productivity hacks, and personal growth</p>
-                <div class="flex">
-                    <button class="bg-linear-to-tr from-yellow-400 via-pink-600 to-purple-600 text-white px-5 py-3 rounded-4xl">Listen on Spotify</button>
-                    <button class="border-2 border-b-emerald-600 text-emerald-600 rounded-4xl px-5 py-3">Subscribe</button>
-                </div>
             </div>
+            <button class="bg-green-500 text-black font-medium  shadow-2xl shadow-green-500   px-2 py-1 rounded-4xl absolute top-[180px] left-[1090px]">NEW</button>
 
-        </div>
-
+            <div class="w-3xl flex align-middle justify-center">
+                <button class="bg-linear-to-tr from-yellow-400 via-pink-600 to-purple-600 text-white px-4 py-2 rounded-4xl absolute top-[800px] left-[790px]"><i class="fa-brands fa-spotify"></i> Listen on Spotify</button>
+                <button class="border-green-500 border text-green-500 px-4 py-2 rounded-4xl absolute top-[800px] left-[1000px] flex gap-3"> <img class="m-auto" src="assets/message.png" alt="">  Subscribe</button>
+            </div>
+        
 
     </section>
 </body>
